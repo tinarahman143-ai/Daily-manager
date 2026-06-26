@@ -1,0 +1,6 @@
+/* Simple styles for MVP */
+body { background:#f8f9fa; }
+.container { max-width:980px; }
+.view { background:white; padding:15px; border-radius:6px; box-shadow:0 0 0 1px rgba(0,0,0,0.02); }
+.mt-3 .view { margin-top:12px; }
+.small-muted { color:#6c757d; font-size:0.9rem; }
